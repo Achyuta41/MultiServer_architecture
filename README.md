@@ -9,7 +9,7 @@ It showcases internal domain resolution, IP allocation, and website hosting — 
 ### 🎯 Objectives
 - Configure **DHCP Server** for automatic IP allocation.  
 - Set up **DNS Server** for local domain resolution.  
-- Host multiple websites (`.com`, `.in`, `.org`) using a single **Web Server**.  
+- Host multiple websites (`.com`, `.in`, `.org`) using a different  **Web Server**.  
 - Verify connectivity through `ping`, `nslookup`, and web browser access.
 
 ---
